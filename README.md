@@ -1,1 +1,2 @@
-This is branch A
+This is branch A and branch B merged
+
